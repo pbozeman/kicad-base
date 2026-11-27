@@ -258,7 +258,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yxc.hk/uploadfiles/2024/02/20240222145745649.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
